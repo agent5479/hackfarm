@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:14:32.852Z",
+  "generatedAt": "2026-12-03T00:39:39.823Z",
   "horizonDays": 92,
   "origin": "2026-12-03",
   "itemIds": [
@@ -2232,7 +2232,7 @@
     {
       "itemId": "294928",
       "date": "2026-12-03",
-      "status": "full"
+      "status": "none"
     },
     {
       "itemId": "294928",
