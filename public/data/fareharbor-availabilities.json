@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:51:26.665Z",
+  "generatedAt": "2026-12-08T08:15:04.710Z",
   "horizonDays": 92,
   "origin": "2026-12-08",
   "itemIds": [
@@ -9,14 +9,6 @@
     "295292"
   ],
   "availabilities": [
-    {
-      "itemId": "294945",
-      "date": "2026-12-09",
-      "pk": -14934842,
-      "startAt": "2026-12-09T06:00:00",
-      "endAt": "2026-12-09T09:00:00",
-      "isBookable": true
-    },
     {
       "itemId": "294945",
       "date": "2026-12-11",
@@ -1739,8 +1731,7 @@
     {
       "itemId": "294945",
       "date": "2026-12-09",
-      "status": "bookable",
-      "pk": -14934842
+      "status": "full"
     },
     {
       "itemId": "294945",
